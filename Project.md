@@ -14,19 +14,21 @@ The websites which sell products and services provide a section which has user r
 
 ## Users
 * Website Admin
-  * Goals:
-  * Relation with other users:
-  * Relation with domain objects:
+  * Goals: Manage the website and perform CRUD operations.
+  * Relation with other users:create,read, update, delete/block users
+  * Relation with domain objects:create,read, update, delete domain objects
 
 * Reviewer
-  * Goals:
-  * Relation with other users:
-  * Relation with domain objects:
+  * Goals: Review/rate the products
+  * Relation with other users: comment, upvote and downvote other users comments and reviews
+  * Relation with domain objects: Review and rate the products and comment on other user's reviews
 
 * Product Owner
-  * Goals:
-  * Relation with other users:
-  * Relation with domain objects:
+  * Goals: Respond to the feedback/review from users
+  * Relation with other users: comment, upvote and downvote other users comments and reviews
+  * Relation with domain objects: comment and message users
+
+Potential APIs: Amazon Product Advertising API
 
 
 
