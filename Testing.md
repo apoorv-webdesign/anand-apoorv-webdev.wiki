@@ -1,6 +1,8 @@
-##Testing
-
 ### All Tests
+* Visit as anonymous
+* See top foods and related posts or users on home page
+* Click on user to see the user profile as visitor
+* Click on post to see post details and comments, but unable to add a comment
 * Register user
 * Automatically navigate to user profile page.
 * Update user profile
